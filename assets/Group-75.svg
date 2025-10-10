@@ -1,0 +1,28 @@
+<svg width="1161" height="1946" viewBox="0 0 1161 1946" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g opacity="0.75" filter="url(#filter0_f_3341_2286)">
+<circle cx="650.5" cy="510.5" r="315.5" fill="url(#paint0_linear_3341_2286)"/>
+</g>
+<g opacity="0.95" filter="url(#filter1_f_3341_2286)">
+<circle cx="510.5" cy="1435.5" r="315.5" fill="url(#paint1_linear_3341_2286)"/>
+</g>
+<defs>
+<filter id="filter0_f_3341_2286" x="140" y="0" width="1021" height="1021" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="97.5" result="effect1_foregroundBlur_3341_2286"/>
+</filter>
+<filter id="filter1_f_3341_2286" x="0" y="925" width="1021" height="1021" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="97.5" result="effect1_foregroundBlur_3341_2286"/>
+</filter>
+<linearGradient id="paint0_linear_3341_2286" x1="650.5" y1="195" x2="650.5" y2="826" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B09779"/>
+<stop offset="1" stop-color="#7D6446"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3341_2286" x1="510.5" y1="1120" x2="510.5" y2="1751" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8D9DB9"/>
+<stop offset="1" stop-color="#8D9DB9"/>
+</linearGradient>
+</defs>
+</svg>

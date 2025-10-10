@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "rentek",
-    "slug": "rentek",
+    "name": "rentek_mobile_app",
+    "slug": "rentek_mobile_app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",

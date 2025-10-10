@@ -2,6 +2,7 @@ const Stack = createNativeStackNavigator();
 import * as React from "react";
 import { NavigationContainer } from "@react-navigation/native";
 import { useFonts } from "expo-font";
+import Splash from "./screens/Splash";
 import SignUp from "./screens/SignUp";
 
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
@@ -28,6 +29,11 @@ const App = () => {
             initialRouteName="FrameComponent"
             screenOptions={{ headerShown: false }}
           >
+            <Stack.Screen
+              name="Splash"
+              component={Splash}
+              options={{ headerShown: false }}
+            />
             <Stack.Screen
               name="FrameComponent"
               component={SignUp}
